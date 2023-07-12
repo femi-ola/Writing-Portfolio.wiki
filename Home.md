@@ -1,6 +1,6 @@
-Welcome to my Writing Portfolio!
+### Welcome to my Writing Portfolio!
 
-Articles:
+### Articles:
 
 Title One
 
