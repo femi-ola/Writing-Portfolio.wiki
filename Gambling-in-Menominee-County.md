@@ -25,11 +25,11 @@ _Phone: (888) 227-9884_
 As part of the responsible gambling services in Michigan, persons can voluntarily self-exclude themselves from gambling activities for life. You can apply for this exclusion with the [Dissociated Persons List Application form](https://www.michigan.gov/mdhhs/-/media/Project/Websites/mgcb/Disassociated-Persons-Forms/Disassociated-Persons-List-Application-Form.pdf?rev=68802e55c84941828ade51510a6742ad&hash=C270BBB04CBA2112E9DA36589BFC8CDD) available on the [Michigan Department of Health and Human Services](https://www.michigan.gov/mdhhs) website. You can choose to opt out of this list after five years. Alternatively, the [Responsible Gaming Database](https://www.michigan.gov/mgcb/-/media/Project/Websites/mgcb/Disassociated-Persons-Forms/Internet-Gaming-and-Sports-Betting-Responsible-Gaming-Database-Application.pdf?rev=0b72fab19c7a437598291384283699f3&hash=4B0853B46BD03FD96397E078756DC094) (RGD) allows persons to exclude themselves from all Michigan-regulated internet sports betting or online gaming. 
 
 As an adult who chooses to gamble, some tips to keep responsible include:
-Use gambling only as a form of entertainment and not as a means to make money
-Do not gamble alone. Bringing a friend along helps you prevent excesses
-Avoid gambling on credit 
-Take breaks often between games and away from gambling
-Avoid taking alcohol while gambling
+* Use gambling only as a form of entertainment and not as a means to make money
+* Do not gamble alone. Bringing a friend along helps you prevent excesses
+* Avoid gambling on credit 
+* Take breaks often between games and away from gambling
+* Avoid taking alcohol while gambling
 
 If you have experienced gambling fraud in Menominee County or online and you reside in Menominee County, you can contact the [Menominee County Sheriff's Office](https://www.menomineecounty.com/departments/?department=85bf1f570592) at:
 
@@ -40,13 +40,13 @@ You can reach the Menominee County Sheriff's office by phone using any of the fo
 
 ### Crime in Menominee County
 The [Federal Bureau of Investigation](https://www.fbi.gov/)’s (FBI) [National Incident-Based Reporting System](https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/explorer/crime/crime-trend) (NIBRS) shows the following data on crime in Menominee County submitted by the Menominee Police Department. The following criminal cases were reported from 2017 to 2021:
-550 cases of larceny-theft 
-0 case of betting/wagering
-3 cases of hacking/computer invasion
-22 cases of identity theft
-24 cases of credit/card automated teller machines fraud
-0 case of an operating/promoting/assisting gambling incident
-0 case of a wire fraud offense
+* 550 cases of larceny-theft 
+* 0 case of betting/wagering
+* 3 cases of hacking/computer invasion
+* 22 cases of identity theft
+* 24 cases of credit/card automated teller machines fraud
+* 0 case of an operating/promoting/assisting gambling incident
+* 0 case of a wire fraud offense
 
 ## Is Online Gambling Legal in Menominee County, Michigan?
 Yes, online sports betting is legal in Menominee County. The right of a resident of Menominee County to participate in lawful online betting is preserved by the Michigan House Bill No. 4916 of 2019. The bill is alternatively called the Lawful Sports Betting Act. Persons in Menominee County must be at least 21 years old to take part in any form of online sports betting.
@@ -59,14 +59,14 @@ Yes, horse betting is legal in Menominee County. The [Michigan Horse Racing Law 
 
 ## Can I play Daily Fantasy Sports Contests in Menominee County, Michigan?
 Yes, you can play daily fantasy sports contests in Menominee County.  [The Fantasy Contests Consumer Protection Act of 2019](https://www.michigan.gov/mgcb/-/media/Project/Websites/mgcb/Internet-Gaming-and-Fantasy-Contests/ActsandRules/Fantasy_Contests_Consumer_Protection_Act_157_of_2019.pdf?rev=97653e8429ff427ca6a0ad2281dd7bf1&hash=F9643917116F00E0F46D1A2DEDE99518) regulates the conduct of daily fantasy sports (DFS) in Michigan and, by extension, in Menominee County. The act controls licensing of operators, governmental duties, and sanctions and penalties for violations. For example, the act prohibits persons below 18 years of age from participating in fantasy contests. 2020 was the first year of regulated DFS in Michigan, with over 14 million dollars in revenue within the first eleven months of the year. Popular DFS operators in Michigan include:
-DraftKings
-FanDuel
-Yahoo Fantasy Sports
-SportsHub Games Network
-FullTime Fantasy Sports Network
-Sports Illustrated SportsBook
-Caesars SportsBook 
-Fantasy Football Players Championship
+* DraftKings
+* FanDuel
+* Yahoo Fantasy Sports
+* SportsHub Games Network
+* FullTime Fantasy Sports Network
+* Sports Illustrated SportsBook
+* Caesars SportsBook 
+* Fantasy Football Players Championship
 
 
 
