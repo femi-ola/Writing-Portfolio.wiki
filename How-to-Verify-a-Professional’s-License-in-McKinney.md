@@ -10,9 +10,13 @@ In September 2021, The Range in McKinney announced the [construction of a new 25
 
 ## How to File an Unfair Business Complaint in McKinney?
 The Consumer Protection Division of the Office of the Attorney General of Texas receives and reviews complaints against individuals and businesses to identify unfair or unlawful business practices. Complainers can file complaints online using the [Consumer Complaint Form](https://txoag.secure.force.com/CPDOnlineForm/) or by completing the [printable complaint form](https://www.texasattorneygeneral.gov/sites/default/files/files/divisions/consumer-protection/Consumer%20Complaint%20Form%20-%20Texas%20Office%20of%20the%20Attorney%20General.pdf) and mailing it to:
+
 Office of the Attorney General
+
 Consumer Protection Division
+
 PO Box 12548
+
 Austin, TX, 78711-2548  
 
 For inquiries or questions you may have on the consumer complaints process, you can call the Consumer Protection Hotline at (800) 621-0508. Note that the Consumer Protection Division cannot serve as your lawyer nor file a lawsuit on your behalf. If a resolution could not be reached between you and the subject of your complaint and you seek to proceed with a legal option, you can file a small claims lawsuit at the  [Collin County Courthouse](https://www.collincountytx.gov/justices_peace/jp4/Pages/default.aspx) located at:
