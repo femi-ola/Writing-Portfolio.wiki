@@ -21,9 +21,13 @@ _Austin, TX, 78711-2548_
 
 For inquiries or questions you may have on the consumer complaints process, you can call the Consumer Protection Hotline at (800) 621-0508. Note that the Consumer Protection Division cannot serve as your lawyer nor file a lawsuit on your behalf. If a resolution could not be reached between you and the subject of your complaint and you seek to proceed with a legal option, you can file a small claims lawsuit at the  [Collin County Courthouse](https://www.collincountytx.gov/justices_peace/jp4/Pages/default.aspx) located at:
 8585 John Wesley
+
 Suite 130
+
 Frisco, TX, 75034
+
 Phone: (972) 731-7300
+
 Hours: 8:30 a.m. to 4:00 p.m.
 
 Small claims suits offer an informal, quicker, and more affordable method to contest matters in a civil court, although you cannot claim compensation of more than $20,000. It is advisable to seek the advice of an experienced attorney for guidance on how to proceed with the civil lawsuit.
