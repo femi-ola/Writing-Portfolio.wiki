@@ -17,9 +17,13 @@ These services include the toll-free Michigan Problem Gambling Helpline run by t
 Gambling treatment providers are also available at the county level in Michigan. Residents of Menominee County can call the helpline at (800) 270-177 or use the gambling treatment providers in Houghton County located at:
 
 _North Coast Counseling Service_
+
 _4731 Highway M-26_
+
 _Unit 1 Suite 3_
+
 _Houghton, MI 49931_
+
 _Phone: (888) 227-9884_
 
 As part of the responsible gambling services in Michigan, persons can voluntarily self-exclude themselves from gambling activities for life. You can apply for this exclusion with the [Dissociated Persons List Application form](https://www.michigan.gov/mdhhs/-/media/Project/Websites/mgcb/Disassociated-Persons-Forms/Disassociated-Persons-List-Application-Form.pdf?rev=68802e55c84941828ade51510a6742ad&hash=C270BBB04CBA2112E9DA36589BFC8CDD) available on the [Michigan Department of Health and Human Services](https://www.michigan.gov/mdhhs) website. You can choose to opt out of this list after five years. Alternatively, the [Responsible Gaming Database](https://www.michigan.gov/mgcb/-/media/Project/Websites/mgcb/Disassociated-Persons-Forms/Internet-Gaming-and-Sports-Betting-Responsible-Gaming-Database-Application.pdf?rev=0b72fab19c7a437598291384283699f3&hash=4B0853B46BD03FD96397E078756DC094) (RGD) allows persons to exclude themselves from all Michigan-regulated internet sports betting or online gaming. 
@@ -34,6 +38,7 @@ As an adult who chooses to gamble, some tips to keep responsible include:
 If you have experienced gambling fraud in Menominee County or online and you reside in Menominee County, you can contact the [Menominee County Sheriff's Office](https://www.menomineecounty.com/departments/?department=85bf1f570592) at:
 
 _831 10th Avenue_
+
 _Menominee, MI 49858_
 
 You can reach the Menominee County Sheriff's office by phone using any of the following numbers: (906) 863-4668, (906) 863-4441, or (800) 236-0242.
