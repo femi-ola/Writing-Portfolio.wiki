@@ -17,7 +17,7 @@ _Consumer Protection Division_
 
 _PO Box 12548_
 
-_Austin, TX, 78711-2548  _
+_Austin, TX, 78711-2548_
 
 For inquiries or questions you may have on the consumer complaints process, you can call the Consumer Protection Hotline at (800) 621-0508. Note that the Consumer Protection Division cannot serve as your lawyer nor file a lawsuit on your behalf. If a resolution could not be reached between you and the subject of your complaint and you seek to proceed with a legal option, you can file a small claims lawsuit at the  [Collin County Courthouse](https://www.collincountytx.gov/justices_peace/jp4/Pages/default.aspx) located at:
 8585 John Wesley
