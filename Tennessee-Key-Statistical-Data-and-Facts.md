@@ -35,6 +35,7 @@ Tennessee's governor position switched from members of the Republican and Democr
 Of the eight senators elected in Tennessee between January 1977 and January 2019 for the class 1 senator, and between January 1993 and January 2021, for the class 2 senator, only 2 were Democrats. This was the reverse of the prior eight elected senators (dating back to 1911 and 1973 for class 1 and 2 senator positions, respectively), where only two were Republicans. Between December 1994 and May 2023, Tennessee has been represented consecutively by six different Republican senators in the U.S. Senate. As of May 2023, Marsha Blackburn, who began her term on January 3rd, 2019, represents Tennessee with William F. Hagerty, whose term started on January 3rd, 2021. Marsha Blackburn is the first woman to represent the state in the U.S. Senate.
 
 **2020 Presidential Election**
+
 Donald Trump, the incumbent and the Republican Party presidential candidate in the 2020 elections, won the votes cast by the residents of Tennessee. Trump had 1,852,475 total votes of the 3,053,851 total votes in the state for 60.7 percentage points. These votes were over one and a half more than his closest challenger Joe Biden who (D) had 1,143,711 votes for 37.5 percentage points.
 
 ## Tennessee Voting Statistics 
