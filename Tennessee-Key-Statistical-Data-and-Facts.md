@@ -67,6 +67,7 @@ The majority of Tennesseans do not have a post-secondary degree as of 2021. Tenn
 Although ethnicity and race-based differences in post-secondary education are shrinking in Tennessee, they are still significant. As of 2021, 20% of Hispanics, 22% of blacks, and 32% of white residents of Tennessee had a bachelor's degree. From 2015 to 2021, the highest increase for bachelors was from Hispanics (6.9%), while whites and blacks were 5.3% and 3.8%, respectively.
 
 **Tennessee Employment Rate**
+
 Tennessee has a population of 5,222,438 persons 16 years and over and 2,706,518 females (51.8%) to 2,515,920 males (48.18%) as of 2021. This number is further distributed into 795,098 persons who are 16-24 years, 3,043,873 25-59 years, and 1,383,467 60 years and over. This labor force category includes 56.24% employed persons (2,937,131), 38.85% who are non-labor force (2,029,002), 4.56% who are not employed (238,372), and 0.34% armed forces personnel (17,933).
   
 The percentage of employed persons in Tennessee has been on an upward trajectory since 2014 when it was 55.7%. The industry employing the highest number of persons in Tennessee as of 2021 was educational services and healthcare and social assistance (22.4%). Administrative and waste management, professional, scientific, and management services employ 10.3% of the workforce, ahead of arts, entertainment, recreation, and accommodation and food services at 8.6%. The industry with the lowest percentage of employment for the civilian population in Tennessee as of 2021 was agriculture, forestry, fishing and hunting (all part of the natural resources and mining supersector) at 0.8%. 
@@ -74,6 +75,7 @@ The percentage of employed persons in Tennessee has been on an upward trajectory
 Tennessee had 3,310,900 employed persons as of March 2023, a 3% (96,900) increase from March 2022.
 
 **Average Income in Tennessee**
+
 The median household income in Tennessee as of 2021 was $59,695, which is 13.5% lower than the U.S. average of $69,021. Families had a median income of $74,709, married couples had $89,329, and nonfamily households had $35,951. The median household income for families with one earner as of May 2022 was $53,188. Families with two or three earners had a median income of $66,989 and $75,394, respectively. 
 
 The poverty rate in Tennessee as of 2021 was 13.6%. The highest poverty rate was for persns under 18 years, at 18.1%. [The average weekly wage in Tennessee](https://www.bls.gov/regions/southeast/news-release/countyemploymentandwages_tennessee.htm) as of the first quarter of 2022 was $1,172. This wage was an 8.8% increase from the first quarter of 2021. Tennessee's weekly wage was ranked eleventh among all states and D.C. by percentage change and twenty-sixth by level.
@@ -96,6 +98,7 @@ The [FBI](https://www.fbi.gov/) estimates crime data statistics for Tennessee co
 Collated data on the property crime rates in Tennessee from 2010 to 2020 show a steady decline consistent with the national trend. However, Tennessee's figures continue to be above that of the U.S., with a rate of about 3,600 per 100,000 persons per year as of 2010 and just under 2,500 in 2020.
 
 **Tennessee Incarceration Rate**
+
 As of December 2019, there were 31,330 inmates in 112 jails located in 95 counties in Tennessee. Also, in this same period, there were 26,349 prisoners in 11 state or private prisons under the jurisdiction of Tennessee correctional authorities. Tennessee also has a community correction system with a population of 62,472 under probation and 11,058 on parole. 
 
 As of 2021, the most prevalent primary offense for inmates was homicide at 19.6%, followed by drug-related crimes at 18.1%. Assault and sex-related offenses were both at 13.6%. 
