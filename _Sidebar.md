@@ -3,3 +3,5 @@
 [How to Verify a Professional’s License in McKinney](https://github.com/femi-ola/Writing-Portfolio/wiki/How-to-Verify-a-Professional%E2%80%99s-License-in-McKinney)
 
 [Gambling in Menominee County](https://github.com/femi-ola/Writing-Portfolio/wiki/Gambling-in-Menominee-County)
+
+[Tennessee Key Statistical Data and Facts](https://github.com/femi-ola/Writing-Portfolio/wiki/Tennessee-Key-Statistical-Data-and-Facts)
