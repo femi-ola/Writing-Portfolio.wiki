@@ -30,4 +30,3 @@ Native Hawaiian and Other Pacific Islanders alone | 0.1%
 </body>
 </html># # 
 
-![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](https://i.ibb.co/NKzQH7X/surfer-seo-score-what-is-covered-and-not-covered-by-renters-insurance-in-new-Jersey.jpg)
