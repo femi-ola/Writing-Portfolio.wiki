@@ -1,5 +1,3 @@
-# Tennessee Key Statistical Data and Facts
-
 ## Tennessee Population Demographics
 Tennessee is a landlocked state in the southeastern part of the United States, [with a population of 7,051,339](https://www.census.gov/quickfacts/TN) as of July 2022 estimates. The state has borders with Missouri, Arkansas, Virginia, Kentucky, Georgia, North Carolina, Alabama, and Mississippi, tying the record with Missouri for the most with other states at eight. 
 
