@@ -41,9 +41,11 @@ Donald Trump, the incumbent and the Republican Party presidential candidate in t
 ## Tennessee Voting Statistics 
 Based on the records from the [Tennessee Secretary of State](https://sos.tn.gov/), there were 4,570,456 total registered voters in Tennessee as of the 2022 general elections. These registered voters included 326,693 inactive and 4,243,763 active voters. Voter turnout during the general elections was a record-breaking figure of 3,045,401 at over 68%. This voter turnout beat the previous record of 2,618,238 set in 2008 by a significant margin. Tennessee does not require voters to register by political party, however, party affiliation among adults in Tennessee leans towards the Republican party 48% and Democrat 36%.
 
+**General Election**
+
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-bff15e4f-7fff-5f4d-15a9-7a299459d478"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">**General Election**</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-bff15e4f-7fff-5f4d-15a9-7a299459d478"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"></span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Year | Voter Turnout | Turnout Percentage (Voting Age Population)
 -- | -- | --
