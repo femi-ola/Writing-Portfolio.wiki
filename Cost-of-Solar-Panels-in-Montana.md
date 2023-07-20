@@ -8,9 +8,10 @@ Montana’s average electricity rate is 9.5 cents per kWh compared to 9.02 cents
 
 Below are the average Montana solar panel costs for solar installations from 3kW to 15kW capacity.
 
+**Average Solar Panel Cost in Montana**
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-1cb4a536-7fff-7669-04b6-f9007ccee122"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Average Solar Panel Cost in Montana</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-1cb4a536-7fff-7669-04b6-f9007ccee122"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"></span></p><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Size | Solar Panel Installation Cost | System Installation Cost After Federal Solar Credit | System Installation Cost After Montana Solar Credit ($500) | Home Size
 -- | -- | -- | -- | --
