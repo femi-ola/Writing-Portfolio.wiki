@@ -7,3 +7,5 @@
 [Gambling in Menominee County](https://github.com/femi-ola/Writing-Portfolio/wiki/Gambling-in-Menominee-County)
 
 [ Tennessee Key Statistical Data and Facts](https://github.com/femi-ola/Writing-Portfolio/wiki/Tennessee-Key-Statistical-Data-and-Facts)
+
+[Cost of Solar Panels in Montana](https://github.com/femi-ola/Writing-Portfolio/wiki/Cost-of-Solar-Panels-in-Montana)
