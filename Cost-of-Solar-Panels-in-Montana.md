@@ -182,15 +182,19 @@ To achieve running your house solely on solar panels in Montana, you need to:
 To go off-grid in Montana, you require a solar panel that can effectively produce your energy needs. You start with the solar system capacity you require, which will also determine the number of solar panels you need. Typical steps to achieve this in Montana include:
 
 **Step 1**
+
 Figure out your current energy use. Knowing your energy use will help determine the solar panel size you require. You can use an electricity usage monitor to get the usage of every device and sum it up. Alternatively, you can use a previous utility bill to get this figure.
 
 **Step 2**
+
 Determine your solar panel requirement. You can calculate this once you have your monthly energy consumption. Assuming 900kWh for monthly usage and using the Montana average peak sunlight hours (4.93) in 30 days comes up to = (monthly usage divided by (4.93 multiplied by 30 = 147.9) ) to give 6.08kW. 
 
 **Step 3** 
+
 Pick your solar panel wattage size. Residential solar panels come in a range of wattages. Using 350 watts as an example will be 6080 watts divided by 350, which gives 18 solar panels.
 
 **Step 4**
+
 See if the number of panels and the size can adequately have enough room to stay on your roof. You can calculate this using the area of the type of solar panel. For example, 350-watt solar panels have an area of 17.6 square feet, and 18 panels will require 18 x 17.6 to give 316.8 square feet.
 
 Below is a table that illustrates this further using 350 watts solar panels priced at $2.54 per watt.
