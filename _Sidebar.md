@@ -7,3 +7,5 @@
 [Tennessee Key Statistical Data and Facts](https://github.com/femi-ola/Writing-Portfolio/wiki/Tennessee-Key-Statistical-Data-and-Facts)
 
 [Cost of Solar Panels in Montana](https://github.com/femi-ola/Writing-Portfolio/wiki/Cost-of-Solar-Panels-in-Montana)
+
+[Fantasy Sports in Illinois](https://github.com/femi-ola/Writing-Portfolio/wiki/Fantasy-Sports-in-Illinois)
