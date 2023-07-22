@@ -53,3 +53,67 @@ Residents of Illinois taking part in fantasy sports can participate in fantasy l
 * Chicago Hounds of Major League Rugby, and 
 * Chicago Red Stars of the National Women’s Soccer League
 
+### Is Fantasy Football legal in Illinois?
+Yes, fantasy football is legal in Illinois as it is a type of fantasy sport which is legal in Illinois. Players of fantasy football in Illinois have to comply with age requirements set by the operator. This typically ranges from 18 years and above. Persons interested in fantasy football in Illinois can play through:
+
+* Fanduel: You can choose a contest, draft your players and play weekly. You can play against your friends, customize your team settings, pick a new team every week, and win cash prizes. Contests include beginner-only contests or mini 5-man-only rosters.
+* DraftKings: Play with a line-up of NFL players and get points for the touchdowns, yards run, and so on of your team. You can win cash prizes even if you do not come first. You can play against your friends in private contests or play against people of your skill level.  
+* OwnersBox: OwnersBox fantasy football allows daily play and provides contests with cash prizes. You win by the points you get through the performance of your team in passing, rushing yards, receptions, touchdowns, and so on. It also has other game modes, such as the lightning lineups. 
+
+### Is Fantasy Baseball Legal in Illinois?
+Yes, fantasy baseball is legal in Illinois. Most fantasy sports operators allow only participants who are at least 18 years of age. Some sites you can play fantasy baseball as a resident of Illinois include:
+* FanDuel: Pick your team of 9 players for your fantasy roster within the defined salary cap. You can choose a contest and play against your friends and family or everyone else daily. Watch and win in contests that sometimes have thousands of winners.
+* DraftKings: Pick from your favorite baseball players and draft a new lineup anytime. Get points for RBI, home runs, run scores, and hits. Opt-in for free or paid contests and win cash prizes daily. 
+* UnderDog: Draft a team of players from at least two teams. These players will accumulate points daily or weekly. Win prizes as one of the top performers from accumulated scores over the contest period.
+
+### How do I bet on Fantasy Sports in Illinois?
+
+Betting on fantasy sports requires some level of skill and interest. Some steps and tips to successfully play fantasy sports in Illinois include:
+* Ensure you pick a fantasy sports league that can hold your interest and for a sport that you are a fan of. An important criterion for successful fantasy sports play is to be a fan of the game
+* Have a strategy for your drafts. For example, it is always better in fantasy football to draft a very scarce position, such as running back, early and reserve drafting the quarterback for later
+* Put your weekly teams together depending on their chance of success for that week and the strengths of their opponents 
+* Watch the game and see how your players do so you can monitor their performance for future selections
+* Plan ahead for the time in the season your selected players may be out with injury. Ensure you have back players for them
+* As the season progresses, have a list of players you can trade for to improve your team and increase your scores
+* As the season runs its course, understand your risks and know what you are willing to bet and lose responsibly
+
+## Playing Online
+### What are the Best DFS sites in Illinois? 
+
+The best DFS sites in Illinois include:
+* FanDuel 
+* DraftKing
+* Owners Box
+* ParlayPlay
+* WinView
+* Outlast
+
+### Are DFS Betting Apps legal in Illinois?
+Yes, DFS betting apps are legal in Illinois, as fantasy sports are legal in Illinois. These apps are extensions of the operator’s gaming applications, and the experience is similar if accessed through the browser of your computer or the free mobile apps of the fantasy games operators. 
+
+### Is PrizePicks Legal in Illinois?
+Yes, PrizePicks is legal and available in Illinois along with 20 other states in the US and Washington DC. PrizePicks provides daily fantasy gaming for residents of Illinois. PrizePicks contests are unique and designed to be players playing against the house rather than the typical fantasy option of drafting teams. This makes it relatively easy to play for beginners, and participants can make their choices in less than a minute. In PrizePicks contests, participants pick athletes and make predictions over or under the player statistics provided by PrizePicks for the athlete for a chance to win. 
+
+### Is bet365 Legal in Illinois?
+No, bet365 is not legal in Illinois. Bet365 games are currently limited to only a few states in the United States, such as New Jersey, Ohio, Colorado, and Virginia. Residents of Illinois who want to participate in Bet365 games have to wait until it is legal in Illinois.
+
+### Is Caesars Sportsbook Legal in Illinois?
+Caesars Sportsbook is legal in Illinois for interested residents. Interested players can participate and place sports bets through Caesars Sportsbook online (website or mobile apps) or at the Caesars Sportsbook at the Grand Victoria Casino in Elgin, Illinois. 
+
+### Is Bovada Legal in Illinois?
+No, Bovada is not legal in Illinois. It provides sports betting online from Costa Rica. However, Illinois’ [Sports Wagering Act](https://www.ilga.gov/legislation/ilcs/ilcs5.asp?ActID=3996&ChapterID=25) states that providers of sports betting in Illinois should be approved by the Illinois Gaming Board. Nonetheless, Bovada is still popular with betters from Illinois, especially as it offers college game bets for players to bet on Illinois college teams from a mobile app.
+
+### Is BetMGM legal in Illinois?
+Yes, BetMGM is legal in Illinois. BetMGM Sportsbook was launched in Illinois with a license approved by the Illinois Gaming Board in January 2022. Parlays and standard bets are available. You can start playing in BetMGM sports betting by registering an account in Illinois.
+
+### Is DraftKings legal in Illinois?
+DraftKings is legal in Illinois. DraftKings operates in Illinois under the casino license of DraftKings at Casino Queen, East St Louis, Illinois. DraftKings operates a sportsbook for sports betting for football, baseball, MMA, basketball, and other sports at this location.
+
+### Is SuperDraft legal in Illinois?
+Yes, SuperDraft is legal in Illinois. SuperDraft provides fantasy sports contests that are legal in Illinois. Participants can register to play, draft their players and take part in multiple game modes to play, increase their ranking, win rewards, and earn experience badges. SuperDraft also allows free play for beginners to practice fantasy drafting.
+
+### Is CBS Sports Fantasy Legal in Illinois?
+Daily CBS Sports fantasy is legal in Illinois. CBS Sports Fantasy allows players 18 or older to register to participate through mobile apps or its website. CBS Fantasy provides contests in baseball, football, hockey, basketball, and college sports. It also has beginner fantasy leagues for learners and custom leagues for dedicated players.
+
+### Is Yahoo Fantasy Legal in Illinois?
+Yes, Yahoo Fantasy Sports is legal in Illinois. Yahoo Fantasy is a platform for persons interested in fantasy gaming to participate in fantasy sports contests during the sports season. For example, you can take part in fantasy baseball during the baseball season and fantasy football during the NFL season. You can draft your teams, join leagues and switch between sports as you play on the Yahoo Fantasy Sports mobile app.
