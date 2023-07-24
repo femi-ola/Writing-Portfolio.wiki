@@ -11,3 +11,5 @@
 [Cost of Solar Panels in Montana](https://github.com/femi-ola/Writing-Portfolio/wiki/Cost-of-Solar-Panels-in-Montana)
 
 [Fantasy Sports in Illinois](https://github.com/femi-ola/Writing-Portfolio/wiki/Fantasy-Sports-in-Illinois)
+
+[Growing Marijuana in Oregon](https://github.com/femi-ola/Writing-Portfolio/wiki/Growing-Marijuana-in-Oregon)
