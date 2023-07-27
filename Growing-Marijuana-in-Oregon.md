@@ -11,16 +11,16 @@ Multiple agencies regulate the Oregon cannabis industry. [The Oregon Department 
 
 The OLCC offers the following types of licenses for the cultivation of recreational marijuana:
 * **Indoor Producer License**: The license grants a producer the privilege to grow marijuana indoors at a licensed property. An indoor production license permits the cultivation of maximum mature plants on canopy sizes in the following tier sizes:
-* * Micro tier I: Up to 625 square feet.
-* * Micro tier II: 626 to 1250 square feet.
-* * Tier I: 1251 to 5000 square feet.
-* * Tier II: 5001 to 10,000 square feet.
+  * Micro tier I: Up to 625 square feet.
+  * Micro tier II: 626 to 1250 square feet.
+  * Tier I: 1251 to 5000 square feet.
+  * Tier II: 5001 to 10,000 square feet.
 
 * **Outdoor Producer License**: An outdoor producer license permits the growth of marijuana outdoors by a producer at a licensed property. An outdoor production license allows growers to cultivate marijuana with the following mature canopy size limits:
-* * Micro tier I: Up to 2,500 square feet.
-* * Micro tier II: 2,501 to 5000 square feet.
-* * Tier I: 5,001 to 20,000 square feet.
-* * Tier II: 20,001 to 40,000 square feet.
+  * Micro tier I: Up to 2,500 square feet.
+  * Micro tier II: 2,501 to 5000 square feet.
+  * Tier I: 5,001 to 20,000 square feet.
+  * Tier II: 20,001 to 40,000 square feet.
 
 * **Mixed Producer License**: Producers with a mixed license can engage in mixed production for outdoor and indoor marijuana. Canopy size limits for growers with a mixed license should be on a 4:1 ratio for outdoor and indoor mature cultivation. The outdoor cultivation canopy sizes cannot exceed the accepted mature outdoor canopy limits.
 
@@ -40,8 +40,8 @@ The Oregon Liquor and Cannabis Commission (OLCC) regulates the growth of recreat
 * A completed [Land Use Compatibility Statement](https://www.oregon.gov/olcc/marijuana/Documents/RecreationalMarijuana_LandUseCompatibilityStatement_OLCC.pdf) from the county or city authority in the county or city of the proposed location for cultivation
 * A sketch or map of the premises with the defined boundaries, the location of any primary residence on the same plot, and a scaled floor plan of all enclosed areas using the [Premises Map Instructions](https://www.oregon.gov/olcc/marijuana/Documents/Licensing_Forms/mj_ref_mapchecklist.pdf) as a guide
 * The structure of the proposed business requiring licensing along with:
-* * A filled [Marijuana Applicant Questionnaire](https://www.oregon.gov/olcc/marijuana/Documents/Licensing_Forms/mj_app_applicants.pdf) with a complete list of legal entities and individuals who are among the applicants for the license
-* * A completed [Individual History Form](https://www.oregon.gov/olcc/marijuana/Documents/Licensing_Forms/mj_app_ih.pdf) for each individual
+  * A filled [Marijuana Applicant Questionnaire](https://www.oregon.gov/olcc/marijuana/Documents/Licensing_Forms/mj_app_applicants.pdf) with a complete list of legal entities and individuals who are among the applicants for the license
+  * A completed [Individual History Form](https://www.oregon.gov/olcc/marijuana/Documents/Licensing_Forms/mj_app_ih.pdf) for each individual
 * A completed [Producer Property Owner Informed Consent Form](https://www.oregon.gov/olcc/marijuana/Documents/Licensing_Forms/mj_pro_informed_consent.pdf)
 
 Parties buying or taking over an existing licensed business are to submit all the information listed above. After the submission, the current licensee should submit a [Change of Ownership Request](https://www.oregon.gov/olcc/marijuana/Documents/Licensing_Forms/mj_change_ownership.pdf) to finalize the purchase or take-over. Producers of recreational marijuana can also obtain approval to grow a medically designated canopy if they submit a [Producer Medically Designated Canopy Registration Form](https://www.oregon.gov/olcc/marijuana/Documents/Licensing_Forms/mj_opt_pro_medcanopy.pdf), with a fee of $100. 
