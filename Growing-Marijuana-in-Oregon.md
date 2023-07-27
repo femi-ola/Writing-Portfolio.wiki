@@ -79,6 +79,7 @@ _Phone: (503) 872-5000, (800) 452-6522_
 
 _Hours: 8:00 a.m. to 5:00 p.m., Monday through Friday_
 
+
 Note that the Governor of Oregon signed [House Bill 4016 (2022)](https://olis.oregonlegislature.gov/liz/2022R1/Measures/Overview/HB4016) on April 4, 2022, which stops all new licenses to grow recreational marijuana in the state until March 31, 2024. All new license applications submitted are on hold.
 
 The Oregon Medical Marijuana Program (OMMP) provides registration for all parties involved in the cultivation of medical marijuana and grow sites in Oregon. Growers are required to:
@@ -111,15 +112,6 @@ Parties interested in securing the Oregon Department of Agriculture (ODA) issued
 * Provide a map of the production area and grow site using the [ODA map tool](https://oda.fyi/HempMapTool)
 
 Growers need an additional [Hemp Seed License Application](https://www.oregon.gov/oda/shared/Documents/Publications/Hemp/2022%20HempSeedApplication.pdf) with the grower license. The hemp grower registration fee of $250 is valid for one year. The hemp grow site registration is for $500. Interested parties can direct their inquiries to:
-
-_Oregon Department of Agriculture_
-
-_635 Capitol Street, North East Suite 100_
-
-_Salem, Oregon 97301-2532_
-
-_Phone: (503) 986-4652_
-
 
 _Oregon Department of Agriculture_
 
