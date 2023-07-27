@@ -67,19 +67,6 @@ _Phone: (503) 872-5000, (800) 452-6522_
 _Hours: 8:00 a.m. to 5:00 p.m., Monday through Friday_
 
 
-Intending applicants or parties interested in additional information about OLCC-issued licenses for cannabis cultivation may visit the commission at:
-
-_Oregon Liquor and Cannabis Commission_
-
-_9079 South East McLoughlin Blvd._
-
-_Portland, OR 97222-7355_
-
-_Phone: (503) 872-5000, (800) 452-6522_
-
-_Hours: 8:00 a.m. to 5:00 p.m., Monday through Friday_
-
-
 Note that the Governor of Oregon signed [House Bill 4016 (2022)](https://olis.oregonlegislature.gov/liz/2022R1/Measures/Overview/HB4016) on April 4, 2022, which stops all new licenses to grow recreational marijuana in the state until March 31, 2024. All new license applications submitted are on hold.
 
 The Oregon Medical Marijuana Program (OMMP) provides registration for all parties involved in the cultivation of medical marijuana and grow sites in Oregon. Growers are required to:
